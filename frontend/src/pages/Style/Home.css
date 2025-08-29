@@ -1,0 +1,16 @@
+.product-card .device-model {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #ffcc80;
+    margin-bottom: 0.5rem;
+  }
+  
+  .product-card ul li a {
+    color: #ff9800;
+    text-decoration: none;
+  }
+  
+  .product-card ul li a:hover {
+    text-decoration: underline;
+  }
+  
